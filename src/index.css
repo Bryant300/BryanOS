@@ -1,0 +1,104 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  background-color: #008080;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+main {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.desktop-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100px;
+  padding: 12px 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+
+.desktop-icons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.desktop-icon__image {
+  font-size: 36px;
+}
+
+.desktop-icon:hover {
+  background-color: #ffffff20;
+}
+
+.desktop-icon:focus-visible {
+  outline: 1px dashed white;
+  outline-offset: 2px;
+  background-color: #000080;
+}
+
+.window {
+  width: 420px;
+  max-width: 100%;
+  margin-top: 24px;
+  padding: 3px;
+  color: #000000;
+  background-color: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #404040 #404040 #ffffff;
+}
+
+.window__titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px;
+  color: #ffffff;
+  background-color: #000080;
+}
+
+.window__titlebar h2 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.window__titlebar button {
+  width: 28px;
+  height: 28px;
+  background-color: #aa0000c5;
+  color: #000000;
+  border: 2px solid;
+  border-color: #ffffff #404040 #404040 #ffffff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.window__content {
+  padding: 16px;
+}
