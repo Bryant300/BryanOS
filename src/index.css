@@ -1,7 +1,7 @@
 :root {
   font-family: Arial, Helvetica, sans-serif;
   color: #ffffff;
-  background-color: #008080;
+  background-color: #000000;
 }
 
 * {
@@ -18,12 +18,17 @@ body {
 }
 
 main {
+  position: relative;
   min-height: 100vh;
   padding: 24px;
+  padding-bottom: 64px;
 }
 
 h1 {
   margin-top: 0;
+  text-align: center;
+  text-transform: uppercase;
+
 }
 
 .desktop-icon {
@@ -65,12 +70,15 @@ h1 {
 .window {
   width: 420px;
   max-width: 100%;
-  margin-top: 24px;
   padding: 3px;
   color: #000000;
   background-color: #c0c0c0;
   border: 2px solid;
   border-color: #ffffff #404040 #404040 #ffffff;
+  position: absolute;
+  top: 120px;
+  left: 160px;
+  max-width: calc(100% - 176px);
 }
 
 .window__titlebar {
@@ -80,6 +88,10 @@ h1 {
   gap: 12px;
   padding: 4px;
   color: #ffffff;
+  background-color: #808080;
+}
+
+.window--active .window__titlebar {
   background-color: #000080;
 }
 
@@ -101,4 +113,93 @@ h1 {
 
 .window__content {
   padding: 16px;
+}
+
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px;
+  background-color: #c0c0c0;
+  color: #000000;
+  border-top: 2px solid #ffffff;
+}
+
+.taskbar__start {
+  height: 36px;
+  padding: 0 12px;
+  background-color: #c0c0c0;
+  color: #000000;
+  border: 2px solid;
+  border-color: #ffffff #404040 #404040 #ffffff;
+  font: inherit;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.taskbar__logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.taskbar__windows {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.taskbar__start {
+  flex-shrink: 0;
+}
+
+.taskbar__window {
+  flex-shrink: 0;
+  width: 160px;
+  height: 36px;
+  padding: 0 8px;
+  background-color: #c0c0c0;
+  color: #000000;
+  border: 2px solid;
+  border-color: #ffffff #404040 #404040 #ffffff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.taskbar__window--active {
+  background-color: #dedede;
+  border-color: #404040 #ffffff #ffffff #404040;
+  font-weight: bold;
+}
+
+.taskbar__clock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 64px;
+  height: 36px;
+  padding: 0 8px;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  font-variant-numeric: tabular-nums;
+}
+
+/* règles petit ecrans */
+@media (max-width: 600px) {
+  .window {
+
+    max-width: calc(100% - 32px);
+  }
 }

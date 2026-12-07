@@ -1,28 +1,36 @@
 import { useState } from "react";
 import DesktopIcon from "./DesktopIcon";
 import Window from "./Window";
+import { Taskbar } from "./Taskbar";
 function Desktop() {
   const [openFolders, setOpenFolders] = useState<string[]>([]);
+  const [activeFolder, setActiveFolder] = useState<string | null>(null);
 
   function openFolder(id: string) {
     setOpenFolders((previous) =>
       previous.includes(id) ? previous : [...previous, id],
     );
+
+    setActiveFolder(id);
   }
 
   function closeFolder(id: string) {
-    setOpenFolders((previous) =>
-      previous.filter((folderId) => folderId !== id),
-    );
+    const remainingFolders = openFolders.filter((folderId) => folderId !== id);
+
+    setOpenFolders(remainingFolders);
+
+    if (activeFolder === id) {
+      const nextFolder = remainingFolders[remainingFolders.length - 1] ?? null;
+
+      setActiveFolder(nextFolder);
+    }
   }
   const folders = [
-    { id: "projects", icon: "📁", label: "Mes projets" },
-    { id: "about", icon: "👨‍💻", label: "À propos" },
+    { id: "projects", icon: "📁", label: "Projets" },
+    { id: "apropos", icon: "👨‍💻", label: "À propos" },
   ];
   return (
     <main>
-      <h1>BryanOS 1.0</h1>
-
       <div className="desktop-icons">
         {folders.map((folder) => (
           <DesktopIcon
@@ -39,20 +47,30 @@ function Desktop() {
           id="projects"
           title="Mes projets"
           onClose={() => closeFolder("projects")}
+          isActive={activeFolder === "projects"}
+          onFocus={() => setActiveFolder("projects")}
         >
           <p>Mes projets seront présentés ici.</p>
         </Window>
       )}
 
-      {openFolders.includes("about") && (
+      {openFolders.includes("apropos") && (
         <Window
-          id="about"
+          id="apropos"
           title="À propos"
-          onClose={() => closeFolder("about")}
+          onClose={() => closeFolder("apropos")}
+          offset={48}
+          isActive={activeFolder === "apropos"}
+          onFocus={() => setActiveFolder("apropos")}
         >
           <p>Bienvenue ! Je m’appelle Bryan.</p>
         </Window>
       )}
+      <Taskbar
+        windows={folders.filter((folder) => openFolders.includes(folder.id))}
+        activeFolder={activeFolder}
+        onSelect={(id) => setActiveFolder(id)}
+      />
     </main>
   );
 }
