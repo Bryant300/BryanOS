@@ -2,23 +2,31 @@ interface DesktopIconProps {
   icon: string;
   label: string;
   onOpen: () => void;
+  buttonRef: (element: HTMLButtonElement | null) => void;
+  isActive: boolean;
 }
 
-function DesktopIcon({ icon, label, onOpen }: DesktopIconProps) {
+function DesktopIcon({
+  icon,
+  label,
+  onOpen,
+  buttonRef,
+  isActive,
+}: DesktopIconProps) {
   return (
     <button
-      className="desktop-icon"
+      ref={buttonRef}
+      className={`desktop-icon ${isActive ? "desktop-icon--active" : ""}`}
       type="button"
-      onDoubleClick={onOpen}
-      onKeyDown={(event) => {
-        if (event.key === "Enter") {
-          onOpen();
-        }
-      }}
+      aria-pressed={isActive}
+      onClick={onOpen}
     >
-      <span className="desktop-icon__image" aria-hidden="true">
-        {icon}
-      </span>
+      <img
+        className="desktop-icon__image"
+        src={icon}
+        alt=""
+        aria-hidden="true"
+      />
       <span>{label}</span>
     </button>
   );

@@ -1,7 +1,11 @@
 import Desktop from "./components/Desktop";
-
+import { BrowserRouter } from "react-router";
 function App() {
-  return <Desktop />;
+  return (
+    <BrowserRouter>
+      <Desktop />
+    </BrowserRouter>
+  );
 }
 
 export default App;

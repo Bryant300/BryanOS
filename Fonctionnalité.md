@@ -67,7 +67,7 @@ Un clic ou une activation au clavier suffit à ouvrir une icône. Le double-clic
 
 À ajouter une fois la première version utilisable et vérifiée :
 
-- [ ] Agrandissement et restauration des fenêtres.
+- [x] Agrandissement et restauration des fenêtres.
 - [ ] Courte animation d'ouverture respectant la préférence de réduction des animations.
 - [ ] Écran de démarrage « Starting BryanOS… », avec possibilité de le passer.
 - [ ] Son de démarrage facultatif, activé par une action explicite du visiteur.
