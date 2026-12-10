@@ -15,14 +15,25 @@ function Clock() {
     hour: "2-digit",
     minute: "2-digit",
   });
+  const date = now.toLocaleDateString("fr-BE", {
+    weekday: "short",
+    day: "2-digit",
+    month: "2-digit",
+  });
 
   return (
     <time
       className="taskbar__clock"
       dateTime={now.toISOString()}
-      title={now.toLocaleDateString("fr-BE")}
+      title={now.toLocaleDateString("fr-BE", {
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+      })}
     >
-      {time}
+      <span className="taskbar__clock-date">{date}</span>
+      <span className="taskbar__clock-time">{time}</span>
     </time>
   );
 }

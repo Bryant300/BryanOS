@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="folder" x1="24" y1="34" x2="232" y2="224" gradientUnits="userSpaceOnUse">
+    <linearGradient id="trash" x1="56" y1="36" x2="200" y2="222" gradientUnits="userSpaceOnUse">
       <stop stop-color="#4F8CFF"/>
       <stop offset="1" stop-color="#7C5CFF"/>
     </linearGradient>
   </defs>
-  <path d="M20 68c0-16 13-29 29-29h67l22 23h68c16 0 29 13 29 29v106c0 16-13 29-29 29H49c-16 0-29-13-29-29V68Z" fill="#232938" stroke="url(#folder)" stroke-width="8"/>
-  <path d="M24 91h208" stroke="url(#folder)" stroke-width="8" stroke-linecap="round"/>
-  <path d="M92 125h72l-7 82H99l-7-82ZM82 125h92M112 125l5-17h22l5 17M117 145v42M139 145v42" fill="none" stroke="url(#folder)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 72h140l-12 150H70L58 72Z" fill="#232938" stroke="url(#trash)" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M42 72h172M90 72l10-34h56l10 34" fill="none" stroke="url(#trash)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 112v72M128 112v72M160 112v72" fill="none" stroke="url(#trash)" stroke-width="9" stroke-linecap="round"/>
 </svg>

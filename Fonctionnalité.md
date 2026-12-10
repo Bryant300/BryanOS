@@ -8,6 +8,18 @@ L'univers rétro doit servir la présentation : le CV, les projets et le contact
 
 ## 2. Identité visuelle
 
+### Direction actuelle — Dark Futuriste Glassmorphism
+
+- Interface sombre premium avec fond immersif.
+- Effets de verre translucide et flou léger.
+- Palette principale : `#0F1117`, `#1A1D26`, `#232938`.
+- Accents bleu `#4F8CFF` et violet `#7C5CFF`.
+- Gradient bleu-violet réservé aux éléments actifs et aux accents.
+- Dossiers SVG personnalisés, contours renforcés et symboles propres à chaque section.
+- Fenêtres modernes avec coins arrondis, ombre douce et animation d'ouverture.
+- Animations discrètes, avec prise en compte de `prefers-reduced-motion`.
+- Barre des tâches, menu Démarrer et boutons adaptés à la nouvelle direction.
+
 - Bureau bleu-vert, personnalisable par la suite.
 - Fenêtres grises, bordures en relief et barres de titre bleues.
 - Bouton « Démarrer », barre des tâches et horloge.
@@ -46,20 +58,22 @@ Les textes et les liens doivent être réels et vérifiés avant publication. Ne
 
 Les cases ci-dessous suivent le travail à réaliser ; elles ne constituent pas une déclaration de fonctionnalités déjà terminées.
 
-- [ ] Afficher le bureau et ses icônes.
-- [ ] Ouvrir une application depuis son icône.
-- [ ] Fermer une fenêtre.
-- [ ] Donner le premier plan à la fenêtre sélectionnée.
-- [ ] Ramener au premier plan une application déjà ouverte sans créer de doublon.
-- [ ] Déplacer les fenêtres sur ordinateur à partir de leur barre de titre.
-- [ ] Garder les commandes des fenêtres accessibles après déplacement ou redimensionnement de l'écran.
-- [ ] Réduire une fenêtre et la restaurer depuis la barre des tâches.
-- [ ] Afficher les applications ouvertes et l'heure dans la barre des tâches.
-- [ ] Ouvrir les applications depuis le menu Démarrer.
-- [ ] Renseigner les projets, la présentation et les compétences.
-- [ ] Proposer le téléchargement du CV et les liens de contact.
-- [ ] Adapter l'affichage aux petits écrans.
-- [ ] Permettre l'utilisation au clavier et afficher le focus.
+- [x] Afficher le bureau et ses icônes.
+- [x] Ouvrir une application depuis son icône.
+- [x] Fermer une fenêtre.
+- [x] Donner le premier plan à la fenêtre sélectionnée.
+- [x] Ramener au premier plan une application déjà ouverte sans créer de doublon.
+- [x] Déplacer les fenêtres sur ordinateur à partir de leur barre de titre.
+- [x] Garder les commandes des fenêtres accessibles après déplacement ou redimensionnement de l'écran.
+- [x] Réduire une fenêtre et la restaurer depuis la barre des tâches.
+- [x] Afficher les applications ouvertes et l'heure dans la barre des tâches.
+- [x] Ouvrir les applications depuis le menu Démarrer.
+- [x] Renseigner les projets et le CV.
+- [x] Renseigner la présentation et les compétences.
+- [x] Proposer le téléchargement du CV.
+- [x] Proposer les liens de contact.
+- [x] Adapter l'affichage aux petits écrans.
+- [x] Permettre l'utilisation au clavier et afficher le focus.
 
 Un clic ou une activation au clavier suffit à ouvrir une icône. Le double-clic pourra être étudié plus tard, sans devenir le seul moyen d'accès.
 
@@ -68,14 +82,45 @@ Un clic ou une activation au clavier suffit à ouvrir une icône. Le double-clic
 À ajouter une fois la première version utilisable et vérifiée :
 
 - [x] Agrandissement et restauration des fenêtres.
-- [ ] Courte animation d'ouverture respectant la préférence de réduction des animations.
-- [ ] Écran de démarrage « Starting BryanOS… », avec possibilité de le passer.
-- [ ] Son de démarrage facultatif, activé par une action explicite du visiteur.
-- [ ] Terminal simulé.
-- [ ] Fond d'écran et thème alternatifs.
-- [ ] Mémorisation locale des préférences visuelles et sonores.
-- [ ] Curseur rétro facultatif, sans gêner la lecture ou les interactions.
-- [ ] Messages humoristiques et corbeille décorative.
+- [x] Courte animation d'ouverture respectant la préférence de réduction des animations.
+- [x] Écran de démarrage « Starting BryanOS… », avec possibilité de le passer.
+- [x] Son de démarrage facultatif, activé par une action explicite du visiteur.
+- [x] Terminal simulé.
+- [x] Fond d'écran et thème alternatifs.
+- [x] Mémorisation locale des préférences visuelles et sonores.
+- [x] Curseur rétro facultatif, sans gêner la lecture ou les interactions.
+- [x] Curseurs personnalisés pour chaque thème.
+- [x] Date et heure dans la même bulle de la barre des tâches.
+- [x] Météo actuelle de Bruxelles dans la barre des tâches.
+- [x] Jeu Démineur accessible depuis le menu Démarrer.
+- [x] Jeu Snake accessible depuis le menu Démarrer.
+- [x] Application Snack accessible depuis le menu Démarrer.
+- [x] Messages humoristiques et corbeille décorative.
+
+### Design system
+
+- [x] Palette bleu-violet Dark Futuriste.
+- [x] Effets glassmorphism sur les fenêtres, cartes et menus.
+- [x] Fond immersif avec halos et particules discrètes.
+- [x] Dossiers SVG personnalisés et transparents.
+- [x] Variantes SVG des dossiers selon chaque thème.
+- [x] Variantes SVG des fichiers selon chaque thème.
+- [x] Logo Démarrer adapté à chaque thème.
+- [x] Logo centré dans toutes les variantes.
+- [x] Lumina OS adouci avec fond gris-bleuté.
+- [x] Textes Lumina OS renforcés pour une meilleure lisibilité.
+- [x] Icône de fichier dédiée au CV.
+- [x] Logo BryanOS personnalisé dans le bouton Démarrer.
+- [x] Hover, focus et état actif sur les raccourcis.
+- [x] Hover et état ouvert sur le bouton Démarrer.
+- [x] Fermeture du menu Démarrer lors d'un clic sur le bureau.
+- [x] Respect de la préférence de réduction des animations.
+- [x] Sélecteur de thèmes dans le menu Démarrer.
+- [x] Thème Lumina OS clair, premium et glassmorphism.
+- [x] Thème RetroDOS old school avec bordures outset et fond turquoise.
+- [x] Thème Nightmare OS avec scanlines, vignette, rouge et dossier secret.
+- [x] Mémorisation locale du thème sélectionné.
+- [x] Adaptation du démarrage au thème choisi.
 
 Le mode sombre est une option ultérieure : commencer par un thème rétro cohérent. Éviter de placer des technologies dans la corbeille si cela peut laisser penser qu'elles sont dévalorisées ; préférer des brouillons ou des bugs fictifs.
 
