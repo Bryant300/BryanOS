@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#111326"/>
+      <stop offset="55%" stop-color="#090a14"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="25%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#4ea8de" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#4ea8de" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#4ea8de" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-purple" cx="78%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#6c47b6" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#6c47b6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#6c47b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ea8de" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#6c47b6" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="ribbon-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ea8de" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#9d7be8" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg-grad)"/>
+  <rect width="1920" height="1080" fill="url(#glow-blue)"/>
+  <rect width="1920" height="1080" fill="url(#glow-purple)"/>
+  <rect width="1920" height="1080" fill="url(#dots)"/>
+  <!-- Ruban verre abstrait en arrière-plan -->
+  <g transform="translate(960, 540) scale(1.15)">
+    <path d="M -260 -320 C -60 -320, 120 -260, 120 -110 C 120 40, -140 60, -140 200 C -140 310, 60 340, 260 280 C 120 380, -240 360, -240 190 C -240 30, 30 0, 30 -120 C 30 -210, -110 -250, -260 -320 Z" fill="url(#ribbon-glass)" stroke="url(#ribbon-stroke)" stroke-width="1.5"/>
+    <path d="M -180 340 C 40 310, 240 220, 220 60 C 200 -80, -60 -90, -60 -220 C -60 -310, 110 -340, 280 -290 C 130 -370, -150 -330, -150 -200 C -150 -50, 110 -40, 120 80 C 130 190, -30 270, -180 340 Z" fill="url(#ribbon-glass)" stroke="url(#ribbon-stroke)" stroke-width="1.2"/>
+  </g>
+</svg>

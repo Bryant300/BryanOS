@@ -11,12 +11,31 @@ export type IconName =
   | "minesweeper"
   | "snack"
   | "snake"
+  | "do-not-open"
   | "os-logo";
 
-export function iconForTheme(iconName: IconName, theme: ThemeName) {
-  if (theme === "bryan") {
-    return `/icons/${iconName}.svg`;
-  }
+const iconFileNames: Record<IconName, string> = {
+  trash: "corbeille",
+  skills: "competences",
+  projects: "projets",
+  about: "a-propos",
+  contact: "contact",
+  cv: "cv",
+  terminal: "terminal",
+  minesweeper: "demineur",
+  snack: "snack",
+  snake: "snake",
+  "do-not-open": "do-not-open",
+  "os-logo": "logo-b",
+};
 
-  return `/icons/${theme}/${iconName}.svg`;
+const themeFolders: Record<ThemeName, string> = {
+  bryan: "le-basic",
+  lumina: "luminaos",
+  retrodos: "retro",
+  nightmare: "horreur",
+};
+
+export function iconForTheme(iconName: IconName, theme: ThemeName) {
+  return `/icons/${themeFolders[theme]}/${iconFileNames[iconName]}.svg`;
 }

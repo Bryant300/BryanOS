@@ -42,12 +42,12 @@ export function Taskbar({
   );
   const brandName =
     theme === "lumina"
-      ? "Lumina OS"
+      ? "LUMINAOS"
       : theme === "retrodos"
-        ? "BryanDOS 1.0"
+        ? "RETRO"
         : theme === "nightmare"
-          ? "Nightmare OS"
-          : "BryanOS 1.0";
+          ? "HORREUR"
+          : "LE BASIC";
 
   useEffect(() => {
     if (focusTaskbarRequest.id) {

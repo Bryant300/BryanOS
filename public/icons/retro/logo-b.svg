@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="8" y="8" width="48" height="48" fill="#c0c7c8" stroke="#111827" stroke-width="2"/>
+  <polyline points="10,54 10,10 54,10" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <polyline points="54,10 54,54 10,54" fill="none" stroke="#52525b" stroke-width="2.5"/>
+  <!-- B facetté rétro -->
+  <polygon points="21,15 36,15 43,21 43,27 36,31 21,37" fill="#4ea8de" stroke="#111827" stroke-width="2" stroke-linejoin="miter"/>
+  <polygon points="21,37 37,31 45,36 45,44 37,49 21,49" fill="#008080" stroke="#111827" stroke-width="2" stroke-linejoin="miter"/>
+  <line x1="22" y1="36.5" x2="39" y2="30" stroke="#ffffff" stroke-width="2"/>
+</svg>

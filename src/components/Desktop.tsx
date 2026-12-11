@@ -17,6 +17,13 @@ import { iconForTheme } from "../themeIcons";
 
 const projects = [
   {
+    name: "Balalike",
+    id: "balalike",
+    description:
+      "Le fil des promenades : une communauté de balades validées, prêtes à être parcourues à son rythme.",
+    url: "https://balalike.vercel.app/",
+  },
+  {
     name: "Snack Turquie",
     id: "snack-turquie",
     description:
@@ -231,7 +238,7 @@ function Desktop({
   }));
   const secretFolder = {
     id: "do-not-open",
-    icon: iconForTheme("cv", theme),
+    icon: iconForTheme("do-not-open", theme),
     label: "DO_NOT_OPEN",
     info: "Fichier caché",
     content: <Secret />,

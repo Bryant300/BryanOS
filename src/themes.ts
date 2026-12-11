@@ -1,10 +1,10 @@
 export type ThemeName = "bryan" | "lumina" | "retrodos" | "nightmare";
 
 export const themeOptions: { id: ThemeName; label: string }[] = [
-  { id: "bryan", label: "BryanOS" },
-  { id: "lumina", label: "Lumina OS" },
-  { id: "retrodos", label: "RetroDOS" },
-  { id: "nightmare", label: "Nightmare OS" },
+  { id: "bryan", label: "Le Basic" },
+  { id: "lumina", label: "LuminaOS" },
+  { id: "retrodos", label: "Retro" },
+  { id: "nightmare", label: "Horreur" },
 ];
 
 export function isThemeName(value: string | null): value is ThemeName {

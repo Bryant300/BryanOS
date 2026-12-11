@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="lum-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef4fc"/>
+      <stop offset="50%" stop-color="#e4ecf8"/>
+      <stop offset="100%" stop-color="#eae7f8"/>
+    </linearGradient>
+    <radialGradient id="lum-sky" cx="22%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#4ea8de" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#90cdf4" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#4ea8de" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lum-lilac" cx="80%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#9f7aea" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#b794f4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#9f7aea" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lum-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#4ea8de" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#9f7aea" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="lum-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#4ea8de" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#805ad5" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#lum-bg)"/>
+  <rect width="1920" height="1080" fill="url(#lum-sky)"/>
+  <rect width="1920" height="1080" fill="url(#lum-lilac)"/>
+  <!-- Ruban glassmorphisme clair irisé -->
+  <g transform="translate(960, 540) scale(1.15)">
+    <path d="M -280 -300 C -50 -310, 140 -240, 130 -90 C 120 60, -150 70, -150 210 C -150 320, 70 350, 270 280 C 120 390, -250 370, -250 200 C -250 40, 30 10, 40 -110 C 50 -200, -100 -240, -280 -300 Z" fill="url(#lum-glass)" stroke="url(#lum-edge)" stroke-width="2"/>
+    <path d="M -160 330 C 60 300, 250 210, 230 50 C 210 -90, -50 -100, -50 -230 C -50 -320, 120 -350, 290 -290 C 130 -380, -140 -340, -140 -210 C -140 -60, 120 -50, 130 70 C 140 180, -20 260, -160 330 Z" fill="url(#lum-glass)" stroke="url(#lum-edge)" stroke-width="1.5"/>
+  </g>
+</svg>

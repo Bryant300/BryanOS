@@ -14,22 +14,22 @@ const bootCopy: Record<
   { brand: string; title: string; label: string }
 > = {
   bryan: {
-    brand: "BryanOS 1.0",
+    brand: "LE BASIC",
     title: "Starting BryanOS…",
     label: "Démarrage de BryanOS",
   },
   lumina: {
-    brand: "Lumina OS",
+    brand: "LUMINAOS",
     title: "Starting Lumina OS…",
     label: "Démarrage de Lumina OS",
   },
   retrodos: {
-    brand: "BryanDOS v1.0",
+    brand: "RETRO",
     title: "Loading...",
     label: "Démarrage de BryanDOS",
   },
   nightmare: {
-    brand: "Nightmare OS",
+    brand: "HORREUR",
     title: "INITIALIZING...",
     label: "Démarrage de Nightmare OS",
   },

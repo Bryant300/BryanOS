@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="retro-teal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#007a78"/>
+      <stop offset="50%" stop-color="#008080"/>
+      <stop offset="100%" stop-color="#006666"/>
+    </linearGradient>
+    <pattern id="retro-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <rect x="0" y="0" width="2" height="2" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="retro-prism-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b2f5ea" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4ea8de" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="retro-prism-2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f47a60" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#004d4d" stop-opacity="0.24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#retro-teal)"/>
+  <rect width="1920" height="1080" fill="url(#retro-grid)"/>
+  <!-- Ruban facetté géométrique rétro en filigrane -->
+  <g transform="translate(960, 520)">
+    <polygon points="-220,-260 120,-260 220,-140 220,-20 60,60 -120,60 -220,-40" fill="url(#retro-prism-1)" stroke="#81e6d9" stroke-opacity="0.28" stroke-width="2"/>
+    <polygon points="-120,60 60,60 240,150 240,270 -140,270 -240,170" fill="url(#retro-prism-2)" stroke="#f47a60" stroke-opacity="0.25" stroke-width="2"/>
+    <polyline points="-220,-260 -120,-180 100,-180 100,-60 -120,60 -120,190 120,190 240,270" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+  </g>
+  <rect width="1920" height="1080" fill="url(#scanlines)"/>
+</svg>

@@ -32,15 +32,15 @@ Conserver une direction Windows 95/98 cohérente, sans mélanger les codes graph
 
 ## 3. Contenus du bureau
 
-| Application | Contenu |
-| --- | --- |
-| Mes projets | Liste des projets et accès à leurs fiches |
-| À propos | Présentation, parcours et objectifs professionnels |
+| Application | Contenu                                                     |
+| ----------- | ----------------------------------------------------------- |
+| Mes projets | Liste des projets et accès à leurs fiches                   |
+| À propos    | Présentation, parcours et objectifs professionnels          |
 | Compétences | Technologies utilisées, illustrées par des projets concrets |
-| Mon CV | Présentation façon Bloc-notes et lien vers le CV en PDF |
-| Contact | Adresse e-mail, GitHub et LinkedIn |
-| Terminal | Navigation par commandes, ajoutée dans un second temps |
-| Corbeille | Contenu humoristique facultatif |
+| Mon CV      | Présentation façon Bloc-notes et lien vers le CV en PDF     |
+| Contact     | Adresse e-mail, GitHub et LinkedIn                          |
+| Terminal    | Navigation par commandes, ajoutée dans un second temps      |
+| Corbeille   | Contenu humoristique facultatif                             |
 
 Les textes et les liens doivent être réels et vérifiés avant publication. Ne pas présenter les exemples de projets du document initial comme des réalisations existantes.
 
@@ -128,19 +128,19 @@ Le mode sombre est une option ultérieure : commencer par un thème rétro cohé
 
 Le terminal interprète uniquement une liste définie de commandes. Il n'exécute ni commandes système ni code saisi par le visiteur.
 
-| Commande | Résultat attendu |
-| --- | --- |
-| `help` | Afficher les commandes disponibles |
-| `about` | Ouvrir la présentation |
-| `projects` | Lister les vrais projets du portfolio |
-| `open <identifiant>` | Ouvrir la fiche du projet correspondant |
-| `skills` | Ouvrir les compétences |
-| `contact` | Ouvrir les coordonnées |
-| `resume` | Afficher le lien de téléchargement du CV |
-| `clear` | Effacer l'historique visible du terminal |
-| `whoami` | Afficher une courte présentation |
-| `coffee` | Afficher « Énergie restaurée ☕ » |
-| `sudo hire bryan` | Afficher un message humoristique et un accès au contact |
+| Commande             | Résultat attendu                                        |
+| -------------------- | ------------------------------------------------------- |
+| `help`               | Afficher les commandes disponibles                      |
+| `about`              | Ouvrir la présentation                                  |
+| `projects`           | Lister les vrais projets du portfolio                   |
+| `open <identifiant>` | Ouvrir la fiche du projet correspondant                 |
+| `skills`             | Ouvrir les compétences                                  |
+| `contact`            | Ouvrir les coordonnées                                  |
+| `resume`             | Afficher le lien de téléchargement du CV                |
+| `clear`              | Effacer l'historique visible du terminal                |
+| `whoami`             | Afficher une courte présentation                        |
+| `coffee`             | Afficher « Énergie restaurée ☕ »                       |
+| `sudo hire bryan`    | Afficher un message humoristique et un accès au contact |
 
 Une commande inconnue affiche une aide courte. Les commandes et les icônes utilisent les mêmes données et les mêmes actions d'ouverture.
 
@@ -276,3 +276,85 @@ Pour la première version, prévoir une seule fenêtre par application. Si les f
 - Les liens et le téléchargement du CV fonctionnent.
 - Les animations et le son ne gênent pas l'accès au contenu.
 - Les textes reflètent les réalisations et contributions réelles de Bryan.
+
+## Prochaine amélioration
+
+1. Design des icônes de dossiers
+
+C'est probablement le point qui apportera le plus gros gain visuel.
+
+Aujourd'hui, si tu crées tes propres dossiers Canva avec la charte :
+
+Dark Futuriste
+Glassmorphism
+Bleu #4F8CFF
+Violet #7C5CFF
+
+ton portfolio paraîtra immédiatement beaucoup plus premium.
+
+2. Écran de démarrage
+
+Avant l'arrivée sur le bureau :
+
+BryanOS
+v1.0.0
+
+Initializing...
+Loading modules...
+Starting desktop...
+
+Animation de 2 secondes maximum.
+
+Ça crée un effet "wow" dès l'ouverture.
+
+3. Barre des tâches
+
+Ajouter en bas :
+
+🏠 BryanOS
+📁 Explorer
+💼 Projects
+📧 Contact
+🕒 22:34
+
+Même si elle est purement décorative.
+
+4. Fenêtres flottantes
+
+Au clic sur un dossier :
+
+Au lieu d'une transition classique :
+
+📁 Projects
+
+➡️
+
+┌──────────────────────┐
+│ Projects ✕ │
+├──────────────────────┤
+│ │
+│ Mon contenu │
+│ │
+└──────────────────────┘
+
+Tu renforces énormément l'illusion OS.
+
+5. Thèmes
+
+Je pense que c'est ce qui pourrait te différencier le plus des autres portfolios.
+
+Bouton :
+
+⚙️ Settings
+
+Puis :
+
+Dark BryanOS
+Lumina OS
+RetroDOS
+Nightmare OS
+
+Très peu de développeurs proposent plusieurs univers visuels complets dans leur portfolio.
+
+Note :
+Ma note actuelle : 8/10. Avec des icônes personnalisées, une barre des tâches et de vraies fenêtres OS, tu peux facilement atteindre un rendu qui donne l'impression d'une application desktop professionnelle plutôt qu'un simple site web

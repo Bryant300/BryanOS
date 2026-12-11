@@ -31,7 +31,8 @@ const helpOutput = (
     <br />
     whoami · coffee · sudo hire bryan
     <br />
-    open &lt;id&gt; : snack-turquie, rapport-ti, berlin, maison-rosalie
+    open &lt;id&gt; : balalike, snack-turquie, rapport-ti, berlin,
+    maison-rosalie
   </span>
 );
 

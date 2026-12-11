@@ -166,6 +166,13 @@ main {
     var(--bg-primary);
 }
 
+html[data-theme="bryan"] main {
+  background-image: url("/wallpapers/wallpaper-le-basic.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 main::before {
   position: fixed;
   inset: 0;
@@ -1369,10 +1376,10 @@ html[data-theme="lumina"] body {
 }
 
 html[data-theme="lumina"] main {
-  background:
-    radial-gradient(circle at 20% 15%, rgba(79, 140, 255, 0.12), transparent 34%),
-    radial-gradient(circle at 82% 78%, rgba(124, 92, 255, 0.08), transparent 38%),
-    linear-gradient(180deg, #edf2f8 0%, #dde5f1 55%, #d1ddf0 100%);
+  background-image: url("/wallpapers/wallpaper-luminaos.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 html[data-theme="lumina"] main::before {
@@ -1472,11 +1479,10 @@ html[data-theme="retrodos"] input {
 }
 
 html[data-theme="retrodos"] main {
-  background:
-    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    #008080;
-  background-size: 32px 32px;
+  background-image: url("/wallpapers/wallpaper-retro.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 html[data-theme="retrodos"] main::before {
@@ -1579,9 +1585,10 @@ html[data-theme="nightmare"] input {
 }
 
 html[data-theme="nightmare"] main {
-  background:
-    radial-gradient(circle at 50% 70%, rgba(139, 0, 0, 0.22), transparent 38%),
-    linear-gradient(180deg, #080808 0%, #000000 100%);
+  background-image: url("/wallpapers/wallpaper-horreur.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 html[data-theme="nightmare"] main::before {
